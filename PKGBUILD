@@ -1,7 +1,7 @@
 # Maintainer: BanHammer  <no@e.mail>
 
 pkgname="stream-tube-desktop-appimage"
-pkgver=1.0.4
+pkgver=1.0.5
 pkgrel=1
 pkgdesc="Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in"
 arch=('x86_64')
